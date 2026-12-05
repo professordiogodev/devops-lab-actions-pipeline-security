@@ -22,7 +22,7 @@ The report is yours to answer. You have three workflows from the Pollie reposito
 > - Write down what was wrong in each workflow, in your own words
 > - Pass the checker and keep the tests green
 
-**Time:** 90-105 min | **Cost:** free | **You need:** git, Python 3 with PyYAML (`python3 -m pip install pyyaml`) and a terminal. `actionlint` is optional (it finds typos in expressions): `brew install actionlint` or download it from its release page.
+**Time:** 90-105 min | **Cost:** free | **You need:** git, Python 3 with PyYAML (`sudo apt-get install -y python3-yaml` on Ubuntu) and a terminal. `actionlint` is optional (it finds typos in expressions): `brew install actionlint` or download it from its release page.
 
 ---
 

