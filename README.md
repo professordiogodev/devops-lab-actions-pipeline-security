@@ -6,6 +6,9 @@
 | **Cost** | free |
 | **You need** | git, Python 3 with PyYAML (`sudo apt-get install -y python3-yaml` on Ubuntu), and a terminal. `actionlint` is optional and used if installed. |
 
+> [!TIP]
+> **Read this the day before:** [`before.pdf`](before.pdf) is one page with the problem, the steps, the key ideas and the traps of this lab. It takes five minutes.
+
 ## How this lab works
 
 1. **Fork** this repository to your own GitHub account (button at the top right).
