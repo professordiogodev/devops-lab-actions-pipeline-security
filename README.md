@@ -25,7 +25,7 @@
 
 ## 🎬 The situation
 
-<p align="center"><img src="assets/gifs/situation.gif?v=7c187404" width="300" alt="A hostile pull request title is pasted into a shell command and runs; passing it through an environment variable keeps it as text"></p>
+<p align="center"><img src="assets/gifs/situation.gif?v=3e925ef1" width="300" alt="A hostile pull request title is pasted into a shell command and runs; passing it through an environment variable keeps it as text"></p>
 
 ```text
 RED TEAM REPORT RT-2204 - Pollie CI/CD pipeline
